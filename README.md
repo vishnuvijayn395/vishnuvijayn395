@@ -12,4 +12,3 @@
   - LinkedIn: https://www.linkedin.com/in/vishnu-vijay-80b383340/  
   - Email: vishnuvijayn395@gmail.com
 
-⚡ Fun fact: I enjoy debugging hardware more than software
